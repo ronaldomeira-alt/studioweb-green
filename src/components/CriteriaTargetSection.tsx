@@ -14,13 +14,13 @@ export function CriteriaTargetSection() {
   ];
 
   return (
-    <section id="para-quem" className="py-24 bg-black relative z-10 bg-green-glow">
+    <section id="para-quem" className="py-24 bg-[#060709] relative z-10 bg-gold-glow">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Title from reference image */}
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
             O Site da StudioWeb{" "}
-            <span className="text-[#00ff66] text-green-glow">
+            <span className="text-gold-gradient text-gold-glow">
               é pra você que:
             </span>
           </h2>
@@ -33,8 +33,8 @@ export function CriteriaTargetSection() {
               key={idx}
               className="card-criteria p-5 sm:p-6 rounded-2xl flex items-start gap-4 group cursor-default"
             >
-              {/* Green horizontal arrow matching reference */}
-              <span className="text-[#00ff66] text-xl font-bold shrink-0 mt-0.5 group-hover:translate-x-1.5 transition-transform">
+              {/* Gold horizontal arrow matching reference */}
+              <span className="text-[#d4af37] text-xl font-bold shrink-0 mt-0.5 group-hover:translate-x-1.5 transition-transform">
                 ⟶
               </span>
               <p className="text-sm sm:text-base text-zinc-300 leading-relaxed font-normal">
@@ -44,13 +44,13 @@ export function CriteriaTargetSection() {
           ))}
         </div>
 
-        {/* Center Green Button from reference */}
+        {/* Center Gold Button from reference */}
         <div className="mt-14 flex flex-col items-center justify-center">
           <a
             href="https://wa.me/5583999520137?text=Ol%C3%A1!%20Me%20identifiquei%20com%20os%20pontos%20do%20site%20e%20quero%20um%20or%C3%A7amento%20para%20minha%20empresa."
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-electric-green px-8 sm:px-10 py-4 rounded-lg text-sm sm:text-base font-black flex items-center justify-center gap-2 uppercase tracking-wider shadow-2xl"
+            className="btn-gold px-8 sm:px-10 py-4 rounded-lg text-sm sm:text-base font-black flex items-center justify-center gap-2 uppercase tracking-wider shadow-2xl"
           >
             <span>Quero alavancar minhas vendas agora!</span>
             <ArrowRight className="w-5 h-5" />

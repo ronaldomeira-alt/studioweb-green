@@ -22,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" className="scroll-smooth dark">
-      <body className="bg-black text-slate-100 antialiased selection:bg-[#00ff66] selection:text-black">
+      <body className="bg-[#060709] text-slate-100 antialiased selection:bg-[#d4af37] selection:text-black">
         {children}
       </body>
     </html>

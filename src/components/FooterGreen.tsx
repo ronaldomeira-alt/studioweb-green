@@ -8,7 +8,7 @@ export function FooterGreen() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2">
           <span className="font-extrabold text-base text-white">STUDIO</span>
-          <span className="font-black text-base text-[#00ff66]">WEB</span>
+          <span className="font-black text-base text-gold-gradient">WEB</span>
           <span className="text-zinc-600">|</span>
           <span>Desenvolvimento de Sites Profissionais de Alta Performance</span>
         </div>

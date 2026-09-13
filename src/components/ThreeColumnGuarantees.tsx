@@ -26,16 +26,16 @@ export function ThreeColumnGuarantees() {
           {items.map((item, index) => (
             <div
               key={index}
-              className="p-6 rounded-xl bg-[#090b0e] border border-white/10 hover:border-[#00ff66]/50 transition-all duration-300 group"
+              className="p-6 rounded-xl bg-[#090b0e] border border-white/10 hover:border-[#d4af37]/40 transition-all duration-300 group"
             >
-              {/* Green diagonal arrow matching reference ↗ */}
+              {/* Gold diagonal arrow matching reference ↗ */}
               <div className="flex items-center justify-between mb-4">
-                <ArrowUpRight className="w-6 h-6 text-[#00ff66] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                <ArrowUpRight className="w-6 h-6 text-[#d4af37] group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 <span className="text-[10px] font-mono text-zinc-500 uppercase">
                   Garantia 0{index + 1}
                 </span>
               </div>
-              <h3 className="text-base sm:text-lg font-bold text-white mb-1.5 group-hover:text-[#00ff66] transition-colors">
+              <h3 className="text-base sm:text-lg font-bold text-white mb-1.5 group-hover:text-[#d4af37] transition-colors">
                 {item.title}
               </h3>
               <p className="text-xs text-zinc-400 leading-relaxed">

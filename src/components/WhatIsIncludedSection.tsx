@@ -22,7 +22,7 @@ export function WhatIsIncludedSection() {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
             Tudo que{" "}
-            <span className="text-[#00ff66] text-green-glow">
+            <span className="text-gold-gradient text-gold-glow">
               você vai ter acesso
             </span>{" "}
             na entrega do seu site
@@ -37,13 +37,13 @@ export function WhatIsIncludedSection() {
           {/* Left Column: Dark Inclusions Checklist */}
           <div className="lg:col-span-7 bg-[#0b0d11] p-7 sm:p-9 rounded-2xl border border-white/10 flex flex-col justify-between">
             <div className="space-y-4">
-              <span className="text-xs font-black uppercase tracking-widest text-[#00ff66]">
+              <span className="text-xs font-black uppercase tracking-widest text-[#d4af37]">
                 PACOTE COMPLETO DE DESENVOLVIMENTO
               </span>
               <ul className="space-y-3.5 pt-2">
                 {inclusions.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3 text-zinc-200 text-sm sm:text-base">
-                    <div className="w-5 h-5 rounded bg-[#00ff66]/15 border border-[#00ff66]/40 flex items-center justify-center text-[#00ff66] shrink-0 mt-0.5">
+                    <div className="w-5 h-5 rounded bg-amber-950/50 border border-[#d4af37]/40 flex items-center justify-center text-[#d4af37] shrink-0 mt-0.5">
                       <Check className="w-3.5 h-3.5 stroke-[3]" />
                     </div>
                     <span>{item}</span>
@@ -54,15 +54,15 @@ export function WhatIsIncludedSection() {
 
             <div className="mt-8 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-zinc-500">
               <span>Sem custos ocultos ou taxas surpresa</span>
-              <span className="text-[#00ff66] font-semibold">Garantia StudioWeb</span>
+              <span className="text-[#d4af37] font-semibold">Garantia StudioWeb</span>
             </div>
           </div>
 
           {/* Right Column: High-Contrast Offer Card (Matching reference white card) */}
           <div className="lg:col-span-5 bg-white text-zinc-900 p-7 sm:p-9 rounded-2xl shadow-2xl flex flex-col justify-between">
             <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">
-                <Award className="w-3.5 h-3.5" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider">
+                <Award className="w-3.5 h-3.5 text-amber-700" />
                 Oportunidade de Mercado
               </div>
 
@@ -76,11 +76,11 @@ export function WhatIsIncludedSection() {
 
               <div className="p-4 rounded-xl bg-zinc-100 border border-zinc-200 space-y-2 text-xs text-zinc-600">
                 <div className="flex items-center gap-2">
-                  <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                  <ShieldCheck className="w-4 h-4 text-amber-600" />
                   <strong className="text-zinc-800">Garantia Total:</strong> Ajustes até sua aprovação.
                 </div>
                 <div className="flex items-center gap-2">
-                  <Zap className="w-4 h-4 text-emerald-600" />
+                  <Zap className="w-4 h-4 text-amber-600" />
                   <strong className="text-zinc-800">Código 100% Seu:</strong> Sem dependência de agência.
                 </div>
               </div>
@@ -91,7 +91,7 @@ export function WhatIsIncludedSection() {
                 href="https://wa.me/5583999520137?text=Ol%C3%A1!%20Vi%20tudo%20o%20que%20est%C3%A1%20incluso%20no%20site%20da%20StudioWeb%20e%20quero%20solicitar%20uma%20proposta."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-4 px-6 rounded-lg bg-black text-[#00ff66] hover:bg-zinc-900 font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl cursor-pointer transition-all hover:scale-[1.02]"
+                className="w-full py-4 px-6 rounded-lg bg-black text-[#d4af37] hover:bg-zinc-900 hover:text-white font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl cursor-pointer transition-all hover:scale-[1.02]"
               >
                 <span>Solicitar Minha Proposta</span>
                 <ArrowRight className="w-4 h-4" />

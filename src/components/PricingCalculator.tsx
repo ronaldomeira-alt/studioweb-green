@@ -46,7 +46,7 @@ export function PricingCalculator() {
     <section className="py-20 bg-black relative z-10 border-t border-white/10">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00ff66]/10 border border-[#00ff66]/30 text-xs font-bold text-[#00ff66] uppercase tracking-wider mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-950/40 border border-[#d4af37]/30 text-xs font-bold text-[#d4af37] uppercase tracking-wider mb-3">
             <Calculator className="w-3.5 h-3.5" />
             Calculadora de Projeto
           </div>
@@ -73,7 +73,7 @@ export function PricingCalculator() {
                 onClick={() => setProjectType(key)}
                 className={`py-3 px-4 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
                   projectType === key
-                    ? "bg-[#00ff66] text-black shadow-[0_0_20px_rgba(0,255,102,0.4)]"
+                    ? "bg-gradient-to-r from-[#f5e6b3] via-[#d4af37] to-[#b8860b] text-black shadow-[0_0_20px_rgba(212,175,55,0.35)]"
                     : "bg-white/[0.04] text-zinc-300 hover:bg-white/[0.08] border border-white/10"
                 }`}
               >
@@ -93,7 +93,7 @@ export function PricingCalculator() {
               <div className="space-y-2 pt-2">
                 {current.beneficios.map((b, i) => (
                   <div key={i} className="flex items-center gap-2.5 text-xs sm:text-sm text-zinc-300">
-                    <Check className="w-4 h-4 text-[#00ff66] shrink-0" />
+                    <Check className="w-4 h-4 text-[#d4af37] shrink-0" />
                     <span>{b}</span>
                   </div>
                 ))}
@@ -105,7 +105,7 @@ export function PricingCalculator() {
                 <span className="text-[11px] text-zinc-400 uppercase tracking-wider block">
                   Prazo Estimado de Entrega
                 </span>
-                <span className="text-2xl sm:text-3xl font-black text-[#00ff66] block mt-1">
+                <span className="text-2xl sm:text-3xl font-black text-[#d4af37] block mt-1">
                   {current.prazo}
                 </span>
                 <span className="text-[10px] text-zinc-500 block mt-1">
@@ -118,7 +118,7 @@ export function PricingCalculator() {
                   href={`https://wa.me/5583999520137?text=Ol%C3%A1!%20Simulei%20o%20projeto%20de%20${current.nome}%20no%20site%20da%20StudioWeb%20e%20gostaria%20de%20um%20or%C3%A7amento.`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-electric-green w-full py-3.5 px-4 rounded-lg text-xs sm:text-sm font-black uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
+                  className="btn-gold w-full py-3.5 px-4 rounded-lg text-xs sm:text-sm font-black uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Pedir Orçamento Deste Projeto</span>
                   <ArrowRight className="w-4 h-4" />
